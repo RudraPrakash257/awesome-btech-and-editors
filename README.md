@@ -7,7 +7,7 @@ A hand-picked list of free, open-source GitHub repos for **BTech students** and 
 ⭐ **Star this repo** if it helped you, so other students can find it too.
 
 ## What this repo does
-- **One place, no searching:** about 150 of the most useful free repos, sorted by what you want to do, plus a monthly 🔥 Trending section of new open-source projects.
+- **One place, no searching:** about 200 of the most useful free repos and resources, sorted by what you want to do, plus a monthly 🔥 Trending section of new open-source projects.
 - **For BTech students:** learn any CS subject, follow a roadmap, prep for DSA and placements, find project ideas, and get free tools, APIs and hosting.
 - **For editors:** free alternatives to Premiere, After Effects and Photoshop, one-click automation (cut silences, auto-captions, compress), AI tools (upscale, remove backgrounds, split vocals), and code-based animation.
 - **For your mind, too:** free books, calm sounds, meditation, games and focus tools for when you need a break.
@@ -322,7 +322,7 @@ Engineering is a marathon. These are free things to read, hear and play when you
 ---
 
 ## Contributing
-Open a PR to add a repo or resource. It must be free (open source, or a legal free/public-domain source), actively maintained, and come with **one line on what it does** for a student or editor.
+Open a PR to add a repo or resource. It must be free (open source, or a legal free/public-domain source), actively maintained (for software), and come with **one line on what it does** for a student or editor.
 
 ## License
 [CC0](https://creativecommons.org/publicdomain/zero/1.0/): free to use, copy and share.
