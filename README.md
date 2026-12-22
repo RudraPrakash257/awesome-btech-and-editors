@@ -2,10 +2,15 @@
 
 A hand-picked list of free, open-source GitHub repos for **BTech students** and **video editors / creators**.
 
+**Tags:** `awesome-list` · `btech` · `cse` · `computer-science` · `placement-preparation` · `dsa` · `interview-preparation` · `web-development` · `machine-learning` · `video-editing` · `student-life` · `open-source`
+
+⭐ **Star this repo** if it helped you, so other students can find it too.
+
 ## What this repo does
 - **One place, no searching:** about 150 of the most useful free repos, sorted by what you want to do, plus a monthly 🔥 Trending section of new open-source projects.
 - **For BTech students:** learn any CS subject, follow a roadmap, prep for DSA and placements, find project ideas, and get free tools, APIs and hosting.
 - **For editors:** free alternatives to Premiere, After Effects and Photoshop, one-click automation (cut silences, auto-captions, compress), AI tools (upscale, remove backgrounds, split vocals), and code-based animation.
+- **For your mind, too:** free books, calm sounds, meditation, games and focus tools for when you need a break.
 - **Every entry gets one line** saying what it does, so you know in five seconds whether you need it.
 - **Free only:** everything here is open source or has a free tier.
 
@@ -16,7 +21,7 @@ A hand-picked list of free, open-source GitHub repos for **BTech students** and 
 
 **Editors:** [Video Editors](#video-editing-apps) · [Automation](#command-line--automation) · [Subtitles](#subtitles--captions) · [Motion Graphics](#motion-graphics--animation) · [Design & Photo](#design-photo--thumbnails) · [Audio](#audio--music) · [AI Tools](#ai-for-video-audio--images) · [Recording](#recording--streaming)
 
-**🔥 [Trending Now](#-trending-now-december-2026)**
+**🔥 [Trending Now](#-trending-now-december-2026)** · **🌿 [Student Life & Relaxation](#-student-life--relaxation)**
 
 ---
 
@@ -272,8 +277,52 @@ Interviews and GATE test these subjects. Use **one main resource per subject** a
 
 ---
 
+# 🌿 Student Life & Relaxation
+Engineering is a marathon. These are free things to read, hear and play when your brain needs a break, plus a few tools that make studying less painful.
+
+## 📚 Free books to read for fun
+- [Project Gutenberg](https://www.gutenberg.org/): 70,000+ free classic books (Sherlock Holmes, Tagore, Dostoevsky, Jane Austen).
+- [Standard Ebooks](https://standardebooks.org/): beautifully formatted free classics; the nicest way to read public-domain books.
+- [Open Library](https://openlibrary.org/): borrow millions of books for free, like a digital library card.
+- [LibriVox](https://librivox.org/): free audiobooks of classics, read by volunteers; good for walks and bus rides.
+- **Good books to start with** (all free on the sites above): *Meditations* by Marcus Aurelius (calm, short stoic thoughts), *Siddhartha* by Hermann Hesse (a gentle journey of self-discovery), *Gitanjali* by Rabindranath Tagore (peaceful poetry), *The Adventures of Sherlock Holmes* (pure fun), *The Prophet* by Kahlil Gibran (short, wise and relaxing).
+- [kovidgoyal/calibre](https://github.com/kovidgoyal/calibre): organises your ebook library and converts any format.
+- [koreader/koreader](https://github.com/koreader/koreader): a comfortable ebook reader for Android and e-readers.
+
+## 🎧 Calm sounds & meditation
+- [meditohq/medito-app](https://github.com/meditohq/medito-app): a 100% free meditation app (Android/iOS), with no ads and no paywall.
+- [remvze/moodist](https://github.com/remvze/moodist): ambient sounds (rain, café, forest, fire) for focus and calm, in the browser.
+- [rafaelmardojai/blanket](https://github.com/rafaelmardojai/blanket): mix relaxing background sounds on Linux.
+- [myNoise](https://mynoise.net/): high-quality calming noise generators for study and sleep.
+- [Calm: Breathe](https://www.calm.com/breathe): a free one-minute breathing guide for before exams or interviews.
+
+## 🎮 Free games for a quick break
+- [lichess-org/lila](https://github.com/lichess-org/lila): [Lichess](https://lichess.org/), free open-source chess with no ads, ever. Puzzles make a great 5-minute break.
+- [supertuxkart/stk-code](https://github.com/supertuxkart/stk-code): a free kart-racing game to play with hostel friends.
+- [Anuken/Mindustry](https://github.com/Anuken/Mindustry): a factory-building tower-defense game (secretly teaches systems thinking).
+- [0ad/0ad](https://github.com/0ad/0ad): a free historical strategy game, like Age of Empires.
+- [xkcd](https://xkcd.com/): the classic comic for engineers; relatable and funny.
+
+## ⏱️ Study smarter, not longer
+- [ankitects/anki](https://github.com/ankitects/anki): flashcards with spaced repetition, so you remember for exams and interviews with less re-reading.
+- [super-productivity/super-productivity](https://github.com/super-productivity/super-productivity): a to-do list, Pomodoro timer and daily planner in one free app.
+- [Pomofocus](https://pomofocus.io/): a simple Pomodoro timer in the browser (25 min study, 5 min break).
+- [logseq/logseq](https://github.com/logseq/logseq): a free, private note-taking app for lecture notes that link together.
+- [AppFlowy-IO/AppFlowy](https://github.com/AppFlowy-IO/AppFlowy): an open-source Notion alternative for planning semesters and projects.
+
+## 📱 Free, ad-free apps students love
+- [TeamNewPipe/NewPipe](https://github.com/TeamNewPipe/NewPipe): a lightweight YouTube app for Android with no ads and background play (great for lectures).
+- [jellyfin/jellyfin](https://github.com/jellyfin/jellyfin): your own media server, to stream your movies and lectures to any device.
+
+## 💚 Mental health matters
+- Feeling stressed, anxious or low? It's okay; talk to someone. **Tele-MANAS (India): call 14416**, a free 24×7 government mental health helpline in many Indian languages ([website](https://telemanas.mohfw.gov.in/)).
+- Talk to your college counsellor, a friend or family. Asking for help is a strength, not a weakness.
+- Sleep 7–8 hours, move a little every day and take real breaks. Your best code comes from a rested brain.
+
+---
+
 ## Contributing
-Open a PR to add a repo. It must be free or open source, actively maintained, and come with **one line on what it does** for a student or editor.
+Open a PR to add a repo or resource. It must be free (open source, or a legal free/public-domain source), actively maintained, and come with **one line on what it does** for a student or editor.
 
 ## License
 [CC0](https://creativecommons.org/publicdomain/zero/1.0/): free to use, copy and share.
